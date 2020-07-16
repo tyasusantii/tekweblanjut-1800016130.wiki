@@ -98,13 +98,11 @@ Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643594-3b681780-c775-11ea-900d-94ed3d28f495.png)
 
--
-
 ![image](https://user-images.githubusercontent.com/62322069/87643634-47ec7000-c775-11ea-9fa7-5d69f9d3dc40.png)
 
--
-
 ![image](https://user-images.githubusercontent.com/62322069/87643672-576bb900-c775-11ea-8982-4b7bcbb23444.png)
+
+-
 
 ![image](https://user-images.githubusercontent.com/62322069/87643707-63f01180-c775-11ea-9199-a5c9256b6c34.png)
 
@@ -113,7 +111,5 @@ Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 ![image](https://user-images.githubusercontent.com/62322069/87643748-6f433d00-c775-11ea-8ad9-b3346ebaa867.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/87643784-7d915900-c775-11ea-9f5f-25caf76d7ad9.png)
-
--
 
 ![image](https://user-images.githubusercontent.com/62322069/87643883-a1ed3580-c775-11ea-91ff-4c3234f30dbf.png)
