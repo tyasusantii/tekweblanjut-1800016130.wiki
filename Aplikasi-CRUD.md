@@ -86,7 +86,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631639-f090d480-c761-11ea-8844-4fa84fd86f8b.png)
 
-- Setelah itu,
+- Setelah itu, sebagai Contoh kita tulis namanya susan dan Email nya lalu klik simpan data
 
 ![image](https://user-images.githubusercontent.com/62322069/87631732-26ce5400-c762-11ea-9bf9-047245895841.png)
 
