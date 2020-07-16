@@ -90,7 +90,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631732-26ce5400-c762-11ea-9bf9-047245895841.png)
 
-- Kemudian,
+- Kemudian, data yang kita simpan tadi akan masuk ke table dan tampilan seperti ini
 
 ![image](https://user-images.githubusercontent.com/62322069/87631831-5b421000-c762-11ea-9496-0b1c906270de.png)
 
