@@ -21,3 +21,7 @@ Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 ![image](https://user-images.githubusercontent.com/62322069/87629920-1a47fc80-c75e-11ea-9fd1-bd13cc127fa5.png)
 
 - Kemudian,
+
+![image](https://user-images.githubusercontent.com/62322069/87630063-727efe80-c75e-11ea-97ec-99195529bd67.png)
+
+- Dan,
