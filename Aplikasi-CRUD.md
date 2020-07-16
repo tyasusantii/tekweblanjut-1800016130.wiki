@@ -79,3 +79,27 @@ Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 ![image](https://user-images.githubusercontent.com/62322069/87643165-b1b84a00-c774-11ea-91f5-5fe2140ae3d5.png)
 
 - Selanjutnya,
+
+![image](https://user-images.githubusercontent.com/62322069/87643307-e62c0600-c774-11ea-91f1-f86ff216b0a4.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643353-f6dc7c00-c774-11ea-8801-c14d7df25263.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643387-052a9800-c775-11ea-960f-3d8f20191c11.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643417-11165a00-c775-11ea-9523-b134c7b975be.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643458-1d9ab280-c775-11ea-80cf-859d38b906b6.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643594-3b681780-c775-11ea-900d-94ed3d28f495.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643634-47ec7000-c775-11ea-9fa7-5d69f9d3dc40.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643672-576bb900-c775-11ea-8982-4b7bcbb23444.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643707-63f01180-c775-11ea-9199-a5c9256b6c34.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643748-6f433d00-c775-11ea-8ad9-b3346ebaa867.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643784-7d915900-c775-11ea-9f5f-25caf76d7ad9.png)
+
+![image](https://user-images.githubusercontent.com/62322069/87643883-a1ed3580-c775-11ea-91ff-4c3234f30dbf.png)
