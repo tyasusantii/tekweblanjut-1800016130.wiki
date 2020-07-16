@@ -48,7 +48,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643634-47ec7000-c775-11ea-9fa7-5d69f9d3dc40.png)
 
--
+- Setelah itu, koding M_user.php untuk menghubungkan data pengguna yang sudah terdaftar di database ke form
 
 ![image](https://user-images.githubusercontent.com/62322069/87643672-576bb900-c775-11ea-8982-4b7bcbb23444.png)
 
