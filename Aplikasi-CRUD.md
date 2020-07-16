@@ -100,9 +100,9 @@ Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643634-47ec7000-c775-11ea-9fa7-5d69f9d3dc40.png)
 
-![image](https://user-images.githubusercontent.com/62322069/87643672-576bb900-c775-11ea-8982-4b7bcbb23444.png)
-
 -
+
+![image](https://user-images.githubusercontent.com/62322069/87643672-576bb900-c775-11ea-8982-4b7bcbb23444.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/87643707-63f01180-c775-11ea-9199-a5c9256b6c34.png)
 
