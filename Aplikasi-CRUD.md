@@ -4,19 +4,19 @@ NIM  : 1800016130
 
 Kelas : Tekweb Lanjut C
 
-Kelas Praktikum = C
+Kelas Praktikum : C
 
-Langkah-langkah dalam pengerjaan Aplikasi CRUD:
+Langkah-langkah untuk membuat Aplikasi CRUD:
 
-- Pertama, 
+- Pertama, buka xampp lalu nyalakan Apache dan MySQL
 
 ![image](https://user-images.githubusercontent.com/62322069/87629566-7a8a6e80-c75d-11ea-86e4-ea79bac045cf.png)
 
-- Selanjutnya,
+- Selanjutnya, bikin database di localhost/phpmyadmin
 
 ![image](https://user-images.githubusercontent.com/62322069/87629770-d0f7ad00-c75d-11ea-8d7d-5638e01621da.png)
 
-- Setelah itu,
+- Dan, berikut adalah data yg dimasukkan pada user_id, user_nama, user_email, user_pass
 
 ![image](https://user-images.githubusercontent.com/62322069/87629920-1a47fc80-c75e-11ea-9fd1-bd13cc127fa5.png)
 
