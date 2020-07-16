@@ -24,7 +24,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87630063-727efe80-c75e-11ea-97ec-99195529bd67.png)
 
-- Dan,
+- Setelah itu, buka cmd di tempat yang sama dan ketikkan php spark serve untuk memastikan instalasi Codeigniter berhasil
 
 ![image](https://user-images.githubusercontent.com/62322069/87631436-7b250400-c761-11ea-9f4a-838b35bf20b2.png)
 
