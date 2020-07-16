@@ -86,7 +86,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631639-f090d480-c761-11ea-8844-4fa84fd86f8b.png)
 
-- Setelah itu, sebagai Contoh kita tulis namanya susan dan Email nya lalu klik simpan data
+- Setelah itu, sebagai contoh kita tulis namanya susan dan Email nya lalu klik simpan data
 
 ![image](https://user-images.githubusercontent.com/62322069/87631732-26ce5400-c762-11ea-9bf9-047245895841.png)
 
@@ -94,7 +94,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631831-5b421000-c762-11ea-9496-0b1c906270de.png)
 
-- Lalu, kita coba untuk Edit(Update) data yang sudah kita tambahkan tadi maka tampilan nya seperti berikut
+- Lalu, kita coba untuk Edit (Update) data yang sudah kita tambahkan tadi maka tampilan nya seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/87631916-8a588180-c762-11ea-879d-6b1b7e78a2e3.png)
 
@@ -114,11 +114,11 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87632691-1ae39180-c764-11ea-8558-239b078f793a.png)
 
-- Selanjutnya, buka project yang sudah kita buat dan di simpan di xampp/htdocs untuk di push ke github kliik pada folder project dan arahkan di file explorer setelah itu klik kanan pilih Git Bash Here
+- Selanjutnya, buka project yang sudah di simpan dalam satu folder yang di letakkan pada local C:\xampp\htdocs untuk di push ke github klik pada folder project dan arahkan di file explorer setelah itu klik kanan pilih Git Bash Here
 
 ![image](https://user-images.githubusercontent.com/62322069/87650524-fd222680-c77b-11ea-8ec5-d440c8de3eaa.png)
 
-- Dan, jangan lupa push ke git hub seperti gambar di bawah
+- Dan, jangan lupa push ke github dengan langkah-langkah seperti gambar di bawah
 
 ![image](https://user-images.githubusercontent.com/62322069/87650663-32c70f80-c77c-11ea-9d8a-a8085266def1.png)
 
