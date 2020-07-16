@@ -54,7 +54,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643707-63f01180-c775-11ea-9199-a5c9256b6c34.png)
 
-- Dan, koding user_form.php untuk halaman form login
+- Dan, koding user_form.php untuk halaman Login Form dengan CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/87643748-6f433d00-c775-11ea-8ad9-b3346ebaa867.png)
 
