@@ -32,11 +32,11 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87630880-685dff80-c760-11ea-8e4f-a628e2c44bc0.png)
 
-- Maka,
+- Selanjutnya, test Login dengan data yang di buat pada database menggunakan password
 
 ![image](https://user-images.githubusercontent.com/62322069/87630775-203edd00-c760-11ea-8019-9617562e86b8.png)
 
-- Dan,
+- Maka,
 
 ![image](https://user-images.githubusercontent.com/62322069/87631550-bb848200-c761-11ea-8d3b-93c4eb9efbf9.png)
 
