@@ -94,7 +94,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631831-5b421000-c762-11ea-9496-0b1c906270de.png)
 
-- Maka,
+- Lalu, kita coba untuk Edit(Update) data yang sudah kita tambahkan tadi maka tampilan nya seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/87631916-8a588180-c762-11ea-879d-6b1b7e78a2e3.png)
 
