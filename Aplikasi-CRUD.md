@@ -114,14 +114,14 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87632691-1ae39180-c764-11ea-8558-239b078f793a.png)
 
--
+- Selanjutnya, buka project yang sudah kita buat dan di simpan di xampp/htdocs untuk di push ke github kliik pada folder project dan arahkan di file explorer setelah itu klik kanan pilih Git Bash Here
 
 ![image](https://user-images.githubusercontent.com/62322069/87650524-fd222680-c77b-11ea-8ec5-d440c8de3eaa.png)
 
--
+- Dan, jangan lupa push ke git hub seperti gambar di bawah
 
 ![image](https://user-images.githubusercontent.com/62322069/87650663-32c70f80-c77c-11ea-9d8a-a8085266def1.png)
 
--
+- Terakhir, untuk memastikan apakah project yang kita buat sudah berhasil push ke github klik Code
 
 ![image](https://user-images.githubusercontent.com/62322069/87650790-6b66e900-c77c-11ea-83b3-5926a376ec98.png)
