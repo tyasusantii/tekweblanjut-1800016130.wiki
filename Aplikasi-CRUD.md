@@ -36,11 +36,11 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87630775-203edd00-c760-11ea-8019-9617562e86b8.png)
 
-- Setelah Login  sesuai dengan data email dan password yang dibuat pada database berhasil menuju halaman HOME. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya dan data yang kita simpan tadi akan masuk ke Table dengan tampilan seperti berikut
+- Setelah Login sesuai dengan data email dan password yang dibuat pada database berhasil menuju halaman User. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya dan data yang kita simpan tadi akan masuk ke Table dengan tampilan seperti berikut, ketika sudah login kita bisa melakukan CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/87631550-bb848200-c761-11ea-8d3b-93c4eb9efbf9.png)
 
-- Selanjutnya,
+- Selanjutnya, klik menambahkan data dengan tampilan seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/87631639-f090d480-c761-11ea-8844-4fa84fd86f8b.png)
 
