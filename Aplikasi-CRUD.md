@@ -30,7 +30,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643307-e62c0600-c774-11ea-91f1-f86ff216b0a4.png)
 
-- Setelah itu, koding user_view untuk home page
+- Setelah itu, koding user_view.php untuk home page
 
 ![image](https://user-images.githubusercontent.com/62322069/87643353-f6dc7c00-c774-11ea-8801-c14d7df25263.png)
 
@@ -38,11 +38,11 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87643417-11165a00-c775-11ea-9523-b134c7b975be.png)
 
-- Dan, koding  Login.php untuk mengarahkan pengguna ke home page dengan mengisi email dan password dengan benar, jika ada ketidak sesuaian dengan data di database maka akan tampil peringatannya
+- Dan, koding Login.php untuk mengarahkan pengguna ke home page dengan mengisi email dan password dengan benar, jika ada ketidak sesuaian dengan data di database maka akan tampil peringatannya
 
 ![image](https://user-images.githubusercontent.com/62322069/87643458-1d9ab280-c775-11ea-80cf-859d38b906b6.png)
 
--
+- Selanjutnya, koding user.php untuk peringatan bahwa username dan password belum dimasukkan
 
 ![image](https://user-images.githubusercontent.com/62322069/87643594-3b681780-c775-11ea-900d-94ed3d28f495.png)
 
