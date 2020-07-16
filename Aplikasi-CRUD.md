@@ -36,7 +36,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87630775-203edd00-c760-11ea-8019-9617562e86b8.png)
 
-- Maka,
+- Setelah Login  sesuai dengan data email dan password yang dibuat pada database berhasil menuju halaman HOME. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya
 
 ![image](https://user-images.githubusercontent.com/62322069/87631550-bb848200-c761-11ea-8d3b-93c4eb9efbf9.png)
 
