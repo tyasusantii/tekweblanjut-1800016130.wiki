@@ -1,8 +1,15 @@
 Nama : Tia Susanti
+
 NIM  : 1800016130
+
 Kelas : Tekweb Lanjut C
+
 Kelas Praktikum = C
 
 Langkah-langkah dalam pengerjaan Aplikasi CRUD:
 
 - Pertama, 
+
+![image](https://user-images.githubusercontent.com/62322069/87629566-7a8a6e80-c75d-11ea-86e4-ea79bac045cf.png)
+
+- Selanjutnya,
