@@ -20,7 +20,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87629920-1a47fc80-c75e-11ea-9fd1-bd13cc127fa5.png)
 
-- Kemudian,
+- Kemudian, seluruh file digabungkan dalam satu folder dan letakkan di C:\xampp\htdocs
 
 ![image](https://user-images.githubusercontent.com/62322069/87630063-727efe80-c75e-11ea-97ec-99195529bd67.png)
 
