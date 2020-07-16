@@ -28,7 +28,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 ![image](https://user-images.githubusercontent.com/62322069/87631436-7b250400-c761-11ea-9f4a-838b35bf20b2.png)
 
-- Lalu,
+- Berikut tampilan hasil dari form login yang sudah dibuat
 
 ![image](https://user-images.githubusercontent.com/62322069/87630880-685dff80-c760-11ea-8e4f-a628e2c44bc0.png)
 
