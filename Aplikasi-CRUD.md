@@ -112,7 +112,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 - Dan, kita coba untuk Delete data dan akan muncul Alert eperti ini " Apakah Anda Yakin Untuk Menghapus Data" ?
 
-![image](https://user-images.githubusercontent.com/62322069/87632588-e4a61200-c763-11ea-9ab7-928ee62f712d.png)
+![image](https://user-images.githubusercontent.com/62322069/87795753-b6632800-c872-11ea-9a59-a56a3de1afaf.png)
 
 - Maka, setelah klik OK tampilan berubah seperti ini data yang sudah di delete akan terhapus
 
