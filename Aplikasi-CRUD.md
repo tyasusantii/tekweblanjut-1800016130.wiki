@@ -116,7 +116,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 - Maka, setelah klik OK tampilan berubah seperti ini data yang sudah di delete akan terhapus
 
-![image](https://user-images.githubusercontent.com/62322069/87632691-1ae39180-c764-11ea-8558-239b078f793a.png)
+![image](https://user-images.githubusercontent.com/62322069/87795964-f2968880-c872-11ea-8f36-bf6d9337bb5d.png)
 
 - Selanjutnya, buka project yang sudah di simpan dalam satu folder yang di letakkan pada local C:\xampp\htdocs untuk di push ke github klik pada folder project dan arahkan di file explorer setelah itu klik kanan pilih Git Bash Here
 
