@@ -28,7 +28,7 @@ Langkah-langkah untuk membuat Aplikasi CRUD:
 
 - Selanjutnya, koding view_tambah_data.php
 
-![image](https://user-images.githubusercontent.com/62322069/87643307-e62c0600-c774-11ea-91f1-f86ff216b0a4.png)
+![image](https://user-images.githubusercontent.com/62322069/87801562-1a3d1f00-c87a-11ea-8dbc-0ea4d6ac0087.png)
 
 - Setelah itu, koding user_view.php untuk home page
 
